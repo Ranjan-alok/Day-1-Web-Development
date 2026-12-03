@@ -1,0 +1,162 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>State Persistence Demo</title>
+</head>
+
+<body style="
+  margin: 0;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  min-height: 100vh;
+  box-sizing: border-box;
+">
+
+  <div style="
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 30px;
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 10px 35px rgba(0,0,0,0.2);
+  ">
+
+    <h2 style="
+      text-align: center;
+      color: #333;
+      margin-bottom: 10px;
+    ">
+      State Persistence Demo
+    </h2>
+
+    <p style="
+      text-align: center;
+      color: #777;
+      font-size: 14px;
+      margin-bottom: 30px;
+    ">
+      Save your filters, bookmarks and inputs automatically.
+    </p>
+
+    <!-- Filters -->
+    <div style="margin-bottom: 25px;">
+
+      <label style="
+        display: block;
+        font-weight: bold;
+        color: #444;
+        margin-bottom: 10px;
+      ">
+        Select Category
+      </label>
+
+      <select id="filter" style="
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ddd;
+        border-radius: 8px;
+        font-size: 15px;
+        background: #f9f9f9;
+        outline: none;
+        cursor: pointer;
+      ">
+        <option value="">All Categories</option>
+        <option value="technology">Technology</option>
+        <option value="design">Design</option>
+        <option value="business">Business</option>
+      </select>
+
+    </div>
+
+    <!-- Bookmarks -->
+    <div style="
+      margin-bottom: 25px;
+      padding: 20px;
+      background: #f5f6ff;
+      border-radius: 10px;
+    ">
+
+      <h3 style="
+        margin-top: 0;
+        color: #333;
+      ">
+        🔖 Bookmarks
+      </h3>
+
+      <p style="
+        color: #777;
+        font-size: 14px;
+      ">
+        Save your favorite item for later.
+      </p>
+
+      <button id="bookmarkBtn" style="
+        width: 100%;
+        padding: 12px;
+        border: none;
+        border-radius: 8px;
+        background: #667eea;
+        color: white;
+        font-size: 15px;
+        font-weight: bold;
+        cursor: pointer;
+      ">
+        Add Bookmark
+      </button>
+
+    </div>
+
+    <!-- User Input -->
+    <div style="margin-bottom: 20px;">
+
+      <h3 style="color: #333;">
+        📝 Your Notes
+      </h3>
+
+      <textarea
+        id="userInput"
+        placeholder="Write something here..."
+        style="
+          width: 100%;
+          height: 120px;
+          padding: 12px;
+          box-sizing: border-box;
+          border: 1px solid #ddd;
+          border-radius: 8px;
+          font-size: 15px;
+          font-family: Arial, sans-serif;
+          resize: vertical;
+          outline: none;
+        "
+      ></textarea>
+
+    </div>
+
+    <!-- Status -->
+    <p id="status" style="
+      text-align: center;
+      color: #16a34a;
+      font-size: 14px;
+      font-weight: bold;
+      min-height: 18px;
+    "></p>
+
+    <p style="
+      text-align: center;
+      color: #999;
+      font-size: 12px;
+      margin-bottom: 0;
+    ">
+      Powered by Local Storage & Session Storage
+    </p>
+
+  </div>
+
+  <script src="day4.js"></script>
+
+</body>
+</html>
