@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#243b55">
+  <meta name="description" content="Explore a responsive digital library collection.">
+  <title>Library Management System</title>
+</head>
+<body>
+  <header class="header">
+    <h1>📚 Library Management System</h1>
+    <p>Discover and explore our digital collection</p>
+  </header>
+
+  <main class="container">
+    <section class="search-section" aria-labelledby="searchHeading">
+      <h2 id="searchHeading">Explore Collection</h2>
+      <p class="intro">Search the sample collection by character name.</p>
+      <form class="search-box" id="searchForm" novalidate>
+        <label class="visually-hidden" for="searchInput">Search collection</label>
+        <input type="search" id="searchInput" placeholder="Search characters..."
+               maxlength="100" autocomplete="off" aria-describedby="searchHelp">
+        <span id="searchHelp" class="visually-hidden">Enter up to 100 characters.</span>
+        <button id="searchBtn" type="submit">Search</button>
+        <button id="resetBtn" type="button" class="secondary">Reset</button>
+      </form>
+    </section>
+
+    <div id="toastContainer" class="toast-container" aria-live="polite" aria-atomic="false"></div>
+
+    <section aria-labelledby="collectionHeading">
+      <div class="section-heading">
+        <h2 id="collectionHeading">Available Collection</h2>
+        <span id="resultCount" class="result-count" aria-live="polite"></span>
+      </div>
+      <div id="loadingContainer" class="card-container" aria-label="Loading collection"></div>
+      <div id="cardContainer" class="card-container"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Library Management System | Vite Configuration Environments</p>
+  </footer>
+  <script type="module" src="/src/app.js"></script>
+</body>
+</html>
